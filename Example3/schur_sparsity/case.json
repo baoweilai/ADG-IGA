@@ -1,0 +1,6 @@
+{
+  "degree": 3,
+  "adaptive_iteration": 8,
+  "schur_column_batch": 64,
+  "display_resolution": 1200
+}

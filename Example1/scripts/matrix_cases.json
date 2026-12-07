@@ -1,0 +1,10 @@
+{
+  "degree": 4,
+  "pixels": 640,
+  "cases": [
+    {"id": "dg_iga", "level": 5, "Ndof": 1191016, "source": "../result/methods/p4/dg/p4/q05/field.pkl"},
+    {"id": "multiresolution_iga", "level": 5, "Ndof": 78299, "source": "../result/methods/p4/ieti/p4/q05.pkl"},
+    {"id": "thb_iga", "level": 5, "Ndof": 15608, "source": "../result/methods/p4/thb/p4/field_q05.pkl"},
+    {"id": "adg_iga", "level": 6, "Ndof": 52324, "source": "../result/methods/p4/adg/p4/fields/p4_q6.pkl"}
+  ]
+}

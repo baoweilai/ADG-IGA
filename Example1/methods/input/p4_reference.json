@@ -1,0 +1,9 @@
+{
+  "reference": {
+    "degree": 5,
+    "level": 11,
+    "eigenvalue": -0.2699058750863507,
+    "dofs": 419646,
+    "field": "../../result/fields/p5_q11.pkl"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "degrees": [
+    4
+  ],
+  "adg_levels": {
+    "4": 12
+  },
+  "ieti_levels": {
+    "4": 10
+  },
+  "iga_levels": {
+    "4": 6
+  },
+  "fixed_dg_levels": 6,
+  "thb_config": "p4_thb.json",
+  "result_root": "../result/methods/p4",
+  "lobpcg_tolerance": 1e-08,
+  "lobpcg_max_iterations": 100000,
+  "initial_breaks": [
+    -2.0,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    2.0
+  ]
+}

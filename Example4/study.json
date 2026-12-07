@@ -1,0 +1,27 @@
+{
+  "molecule": "C6H6",
+  "degrees": [
+    1,
+    2,
+    3
+  ],
+  "main_iterations": 12,
+  "reference_degree": 3,
+  "reference_iterations": 12,
+  "energy_plot_iterations": {"1": 12, "2": 12, "3": 10},
+  "half_extent_bohr": 20.0,
+  "root_elements_per_axis": 24,
+  "theta": 0.3,
+  "hartree_initial_refinement_levels": 7,
+  "geometry": {
+    "point_group": "D6h",
+    "cc_angstrom": 1.397,
+    "ch_angstrom": 1.084,
+    "bohr_angstrom": 0.529177210903,
+    "source": "https://cccbdb.nist.gov/expgeom2x.asp?casno=71432",
+    "reference": "Herzberg, Electronic spectra and electronic structure of polyatomic molecules, 1966"
+  },
+  "electron_count": 42,
+  "occupied_orbitals": 21,
+  "occupancy": 2.0
+}

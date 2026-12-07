@@ -1,0 +1,45 @@
+{
+  "molecule": "CH4",
+  "bond_bohr": 2.081731,
+  "half_extent": 10,
+  "root_elements_per_axis": 12,
+  "main_iterations": 15,
+  "reference_iterations": 16,
+  "density_iteration": 15,
+  "reference_case": "p5_theta3",
+  "ks_preconditioner_eigenvalue_margin": null,
+  "hartree_initial_refinement_levels": 9,
+  "hartree_degree_offset": 0,
+  "cases": [
+    [
+      1,
+      0.3,
+      15
+    ],
+    [
+      2,
+      0.3,
+      15
+    ],
+    [
+      3,
+      0.3,
+      15
+    ],
+    [
+      3,
+      0.1,
+      12
+    ],
+    [
+      3,
+      0.2,
+      12
+    ],
+    [
+      5,
+      0.3,
+      16
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "theta": 0.3,
+  "target_iteration": 12,
+  "eigensolver_tolerance": 1e-08,
+  "maximum_updates": 1000,
+  "trajectory_maximum_updates": 100000
+}

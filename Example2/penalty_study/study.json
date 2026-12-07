@@ -1,0 +1,16 @@
+{
+  "degree": 3,
+  "theta": 0.3,
+  "penalty_constants": [
+    10,
+    100,
+    1000
+  ],
+  "methods": [
+    "ti_sgs",
+    "none"
+  ],
+  "adaptive_iterations": 10,
+  "condition_tolerance": 0.0001,
+  "condition_max_iterations": 100000
+}

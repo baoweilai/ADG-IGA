@@ -1,0 +1,62 @@
+[
+  {
+    "level": 1,
+    "KS_dofs": 729,
+    "energy_error_Ha": 4.847743442746394,
+    "condition_number": 1.076355415735641
+  },
+  {
+    "level": 2,
+    "KS_dofs": 2297,
+    "energy_error_Ha": 3.038678586034944,
+    "condition_number": 1.1711490351699896
+  },
+  {
+    "level": 3,
+    "KS_dofs": 3868,
+    "energy_error_Ha": 1.3663464374380476,
+    "condition_number": 5.77812005621439
+  },
+  {
+    "level": 4,
+    "KS_dofs": 5439,
+    "energy_error_Ha": 0.3775033713336171,
+    "condition_number": 5.66377091509088
+  },
+  {
+    "level": 5,
+    "KS_dofs": 7010,
+    "energy_error_Ha": 0.07177313875772562,
+    "condition_number": 5.482638837846392
+  },
+  {
+    "level": 6,
+    "KS_dofs": 8581,
+    "energy_error_Ha": 0.017620269821700063,
+    "condition_number": 5.429927533288964
+  },
+  {
+    "level": 7,
+    "KS_dofs": 10997,
+    "energy_error_Ha": 0.0026684865562991433,
+    "condition_number": 6.275968408594567
+  },
+  {
+    "level": 8,
+    "KS_dofs": 13535,
+    "energy_error_Ha": 0.0004719817282712313,
+    "condition_number": 13.012973255737323
+  },
+  {
+    "level": 9,
+    "KS_dofs": 15687,
+    "energy_error_Ha": 0.0003001599405116906,
+    "condition_number": 20.644618737635746
+  },
+  {
+    "level": 10,
+    "KS_dofs": 18899,
+    "energy_error_Ha": 0.00016450316981675428,
+    "condition_number": 27.4063608636698
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "degrees": [
+    2,
+    3
+  ],
+  "adg_levels": {
+    "2": 11,
+    "3": 12
+  },
+  "ieti_levels": {
+    "2": 8,
+    "3": 10
+  },
+  "iga_levels": {
+    "2": 5,
+    "3": 6
+  },
+  "fixed_dg_levels": 6,
+  "thb_config": "thb_iga_optimized/config.json",
+  "result_root": "../result/methods",
+  "lobpcg_tolerance": 1e-08,
+  "lobpcg_max_iterations": 100000,
+  "initial_breaks": [
+    -2.0,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    2.0
+  ]
+}

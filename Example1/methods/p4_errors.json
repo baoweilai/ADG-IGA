@@ -1,0 +1,43 @@
+{
+  "reference_metadata": "input/p4_reference.json",
+  "initial_breaks": [
+    -2.0,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    2.0
+  ],
+  "output": "../result/methods/p4/comparison",
+  "iga": {
+    "4": {
+      "directory": "../result/methods/p4/iga/p4",
+      "levels": 6
+    }
+  },
+  "adg": {
+    "4": {
+      "directory": "../result/methods/p4/adg/p4",
+      "levels": 12
+    }
+  },
+  "ieti": {
+    "4": {
+      "directory": "../result/methods/p4/ieti/p4",
+      "levels": 10
+    }
+  },
+  "thb": {
+    "4": {
+      "directory": "../result/methods/p4/thb/p4",
+      "levels": 16
+    }
+  },
+  "fixed_dg": {
+    "4": {
+      "directory": "../result/methods/p4/dg/p4",
+      "levels": 6
+    }
+  }
+}

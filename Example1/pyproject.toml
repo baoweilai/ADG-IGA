@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atom-adaptive"
+version = "1.0.0"
+description = "Single-atom 3D adaptive SIPDG-IGA numerical example"
+requires-python = ">=3.10"
+dependencies = ["numpy==1.26.4", "scipy==1.13.1", "psutil", "threadpoolctl", "scikit-sparse", "matplotlib"]
+
+[tool.setuptools]
+package-dir = {"" = "src", "iga_common" = "../iga_common"}
+
+[tool.setuptools.packages.find]
+where = ["src", ".."]
+include = ["atom_adaptive*", "iga_common*"]
